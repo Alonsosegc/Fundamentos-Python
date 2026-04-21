@@ -10,3 +10,13 @@ Cada carpeta representa un ejercicio nuevo, ordenados por fecha de creación.
 | # | Ejercicio | Descripción |
 |---|-----------|-------------|
 | 01 | Calculadora de Sueldos | Calcula sueldo total con bonos de fin de año según cargo |
+
+# Calculadora de Sueldos
+
+Calcula el sueldo total de un empleado incluyendo bono de fin de año
+y bono adicional según su cargo (Junior, Senior o Gerente).
+
+## Cómo ejecutarlo
+1. Clonar el repositorio
+2. Ejecutar `python calculadora.py`
+3. Ingresar nombre, cargo y sueldo cuando se solicite
